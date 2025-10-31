@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# LanceDB data
+/db/
+
+# Render
+.env
+
+# Mac
+.DS_Store
